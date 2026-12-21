@@ -1,6 +1,6 @@
 # AITool100 — AI Tools Directory
 
-A curated directory of **267 AI tools** across 12 categories, with pricing labels
+A curated directory of **300+ AI tools** across 12 categories, with pricing labels
 (free / freemium / paid), China-accessibility notes, reviews, tutorials and
 comparison roundups. Updated daily.
 
